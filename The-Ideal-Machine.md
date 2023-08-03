@@ -11,4 +11,4 @@ The following hardware configuration is pretty great, and you should consider bu
 - Wire inspection and grounding
 
 **Buy a Replacement TJC screen**  
-https://www.aliexpress.us/item/3256804492446621.htm
+https://www.aliexpress.us/item/3256804492446621.html
