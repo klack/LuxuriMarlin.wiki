@@ -1,1 +1,1 @@
-Welcome to the LuxuriMarlin wiki!!
+Welcome to the LuxuriMarlin wiki!
