@@ -76,9 +76,15 @@ docs/he underside of the stepper driver (opposite the heat sink), there is no mi
 ## Identify Your Extruders
 There have been several different extruders offered for the D3 printer line, but to install Luxuri firmware, you only need to determine whether you have one of the extruders listed below. If not, you don't need a build flag to represent your extruders.
 
+### How to identify Stock extruders:
+* You can disconnect the VGA cable at the head
+
+### How to identify Upgraded BMG extruders:
+* You cannot disconnect the VGA cables at the head
+
 ### How to identify Titan extruders:
-* They DO NOT have "E1" odocs/ or any other text printed on the cover
-* The filament release lever sticks straight up out of the top of the exdocs/
+* They DO NOT have "E1" or any other text printed on the cover
+* The filament release lever sticks straight up out of the top of the extruder.
 * If you install firmware for Titan extruders, but you do not have Titan extruders, your right-hand (E2) extruder will probably turn backwards
 * They look like the following pictures:
 
