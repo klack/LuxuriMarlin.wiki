@@ -33,9 +33,10 @@ Power Switch Type:
   Maintained = MaintainedPowerSwitch
 Probes:
   Antclabs BL-Touch = BLTouchProbe
-Extruders (Default is stock extruder):
+Extruders:
+  Stock = (default) 
+  BMG = BMGExtruder 
   Hictop Titan Extruder = HictopTitanExtruder
-  BMG = BMGExtruder
 Acessories:
   PFTE Hotend = (default)
   All Metal Hotend = AllMetalHotend
