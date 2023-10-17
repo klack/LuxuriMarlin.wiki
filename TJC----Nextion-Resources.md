@@ -18,3 +18,4 @@
 
 [Nextion Intruction Set](https://nextion.tech/instruction-set/)
 
+[Luxuri Screen Schema](https://app.swaggerhub.com/apis-docs/RLAYTON/LuxuriFirmware/1#/printer)
