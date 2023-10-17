@@ -1,4 +1,4 @@
-[Official Tutorials and Guides (Thierry's Blog)](https://nextion.tech/author/thierry/)
+[Official Tutorials and Guides (Thierry's Blog)](https://nextion.tech/blogs/)
 
 [Specifications](http://www.lyonscomputer.com.au/Electronic-Devices/Nextion-HMI-LCD-Display/Nextion-HMI-LCD-Display.html#Linux)
 
