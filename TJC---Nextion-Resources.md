@@ -1,0 +1,1 @@
+[Specifications](http://www.lyonscomputer.com.au/Electronic-Devices/Nextion-HMI-LCD-Display/Nextion-HMI-LCD-Display.html#Linux)
