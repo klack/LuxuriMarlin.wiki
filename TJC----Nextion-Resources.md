@@ -6,7 +6,7 @@
 
 [ESP8266 Guide](https://web.archive.org/web/20230125012238/http://hobbytronics.com.pk/noobs-guide-to-nextion-displays/https://web.archive.org/web/20230125012238/http://hobbytronics.com.pk/noobs-guide-to-nextion-displays/)
 
-[Software Serial Library](https://github.com/ahmeaqas/Nextion)
+[Software Serial Library Fork](https://github.com/ahmeaqas/Nextion)
 
 [Cheap X3 Purchase Link](https://www.aliexpress.us/item/3256804492446621.html)
 
