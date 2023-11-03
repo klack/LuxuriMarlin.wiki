@@ -4,4 +4,4 @@
 1. Configure your machine here `Marlin\Configuration_MyTenlog.h`
 1. Make custom changes if you wish, by editing `Marlin\Configuration.h` and `Marlin\Configuration_MyTenlog.h`
 1. Press F5 to build
-1. Find your hex file at `.pio\build\My_Tenlog`
+1. Find your hex file at `.pio\build\My_Tenlog\firmware.hex`
