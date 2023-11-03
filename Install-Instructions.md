@@ -49,7 +49,7 @@ Verify you have a compatible hardware configuration. [This page can help you ide
 ### Install Display Firmware
 If you have a TJC Display, use the following instructions to install Luxuri firmware. If you have a DWIN screen, this install is outside the scope of these instructions, you can find more information on [this page.](https://github.com/klack/LuxuriMarlin/wiki/DWIN-Display-Notes)
 
-1. The display firmware is linked from the [releases page](https://github.com/klack/LuxuriMarlin/releases).  It will be a .tft file in the 'Screen' folder.
+1. The display firmware is located [here](https://drive.google.com/drive/folders/1-VMaHdPYJwY3nHS6EABWBEM3WA4SulH1).  Choose the correct firmware for your screen type.
 
 1. Power off the printer.
 
