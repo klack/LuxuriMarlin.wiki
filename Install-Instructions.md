@@ -64,7 +64,7 @@ If you have a TJC Display, use the following instructions to install Luxuri firm
 ### Install Mainboard Firmware ###
 There are several ways to load the firmware onto the mainboard. These instructions are only going to discuss using PrusaSlicer, but it is possible to use Cura or xloader or numerous other programs.
 
-1. The Luxuri firmware binary is is linked from the [releases page](https://github.com/klack/LuxuriMarlin/releases).  The binary file will be a `.hex` file or possibly `.bin` file.  You can also compile from source.
+1. The Luxuri firmware binary is is linked from the [releases page](https://github.com/klack/LuxuriMarlin/releases).  The binary file will be a `.hex` file or possibly `.bin` file.  You can also [compile from source](https://github.com/klack/LuxuriMarlin/wiki/Compiling-from-Source).
 
 1. If you do not have PrusaSlicer _**with drivers**_ installed on a computer, [install that next](https://www.prusa3d.com/page/prusaslicer_424/).
 
