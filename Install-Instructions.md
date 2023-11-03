@@ -66,7 +66,7 @@ There are several ways to load the firmware onto the mainboard. These instructio
 
 1. The Luxuri firmware binary is is linked from the [releases page](https://github.com/klack/LuxuriMarlin/releases).  The binary file will be a `.hex` file or possibly `.bin` file.  You can also compile from source.
 
-1. If you do not have PrusaSlicer installed on a computer, [install that next](https://www.prusa3d.com/page/prusaslicer_424/).
+1. If you do not have PrusaSlicer **with drivers** installed on a computer, [install that next](https://www.prusa3d.com/page/prusaslicer_424/).
 
 1. Run PrusaSlicer. If the Configuration Wizard window pops up, you can click `Cancel` to skip this step.  
 ![Prusa Configuration Wizard](docs/install_instructions/PrusaSlicerConfigWizard.jpg)
