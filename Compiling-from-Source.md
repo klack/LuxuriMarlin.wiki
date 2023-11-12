@@ -1,4 +1,4 @@
-1. Download the latest source from: https://github.com/klack/LuxuriMarlin/archive/refs/heads/luxmarlin-2.1.2.1.zip
+1. Download and extract the latest source from: https://github.com/klack/LuxuriMarlin/archive/refs/heads/luxmarlin-2.1.2.1.zip
 1. Open Visual Studio Code
 1. Install the PlatformIO extension
 1. Open the `LuxuriMarlin` folder from the file menu
