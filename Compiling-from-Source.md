@@ -1,6 +1,6 @@
 1. Open VS Code
 1. Install the PlatformIO extension
-1. Open the project folder
+1. Open the project folder from the file menu
 1. Do not use Auto Build Marlin
 1. Configure your machine here `Marlin\Configuration_MyTenlog.h`
 1. Make custom changes if you wish, by editing `Marlin\Configuration.h` and `Marlin\Configuration_MyTenlog.h`
