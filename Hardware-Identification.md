@@ -80,7 +80,7 @@ There have been several different extruders offered for the D3 printer line, but
 * You cannot disconnect the VGA cable at the head.
 
 ### How to identify Stock extruders:
-* On older models you can disconnect the VGA cables at the head.
+* You can disconnect the VGA cables at the head.
 * After installing Luxuri, when you print, prints are far underextruded.
 
 ### How to identify Titan extruders:
